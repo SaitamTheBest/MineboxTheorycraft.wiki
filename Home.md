@@ -52,7 +52,7 @@ Cette commande recherche un item dans le fichier de sauvegarde. Il renvoie une f
 
 | Paramètre | Type     | Description                |
 | :-------- | :------- | :------------------------- |
-| `name` | `Texte` | **Requis**. Nom de l'item |
+| `name` | `Texte` | **Optionnel**. Nom de l'item |
 
 #### Afficher ou modifier un message commerce
 
@@ -62,3 +62,13 @@ Cette commande renvoie deux boutons où l'utilisateur peut choisir entre affiche
   /message-commerce
 ```
 
+#### Afficher tous les items suivant une méthode de tri
+
+Cette commande renvoie un `Embed` contenant tous les objets suivant trois modes de tri:
+> *Ordre alphabétique*
+> *Prix croissant*
+> *Bénéfice croissant*
+
+```
+  /list-items
+```
