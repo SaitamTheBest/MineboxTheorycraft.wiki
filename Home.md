@@ -79,7 +79,9 @@ Cette commande renvoie deux boutons où l'utilisateur peut choisir entre affiche
 
 Cette commande renvoie un `Embed` contenant tous les objets suivant trois modes de tri:
 > *Ordre alphabétique*
+
 > *Prix croissant*
+
 > *Bénéfice croissant*
 
 ```
