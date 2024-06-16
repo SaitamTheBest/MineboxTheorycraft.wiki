@@ -18,17 +18,30 @@ Cette commande ajoute les items d'un jeu dans un fichier qui sauvegarde tous les
 | `price` | `Texte` | **Requis**. Prix de l'item |
 | `image` | `Image` | **Facultatif**. Image de l'item |
 
-#### Ajouter les crafts d'un item
+#### Ajouter un craft d'un item
 
-Cette commande ajoute les crafts d'un item. Il met à jour dans le fichier de sauvegarde.
+Cette commande ajoute un craft d'un item. Il met à jour dans le fichier de sauvegarde.
 
 ```
-  /craft-item
+  /add-craft-item
 ```
 
 | Paramètre | Type     | Description                |
 | :-------- | :------- | :------------------------- |
-| `name` | `Texte` | **Requis**. Nom de l'item  |
+| `name-item-to-modify` | `Texte` | **Requis**. Nom de l'item sur lequel on veut ajouter un craft |
+| `name-item-add` | `Texte` | **Requis**. Nom de l'item à ajouter à un craft d'un item  |
+
+#### Supprime un craft d'un item
+
+Cette commande supprime un craft d'un item. Il met à jour dans le fichier de sauvegarde.
+
+```
+  /delete-craft-item
+```
+
+| Paramètre | Type     | Description                |
+| :-------- | :------- | :------------------------- |
+| `name` | `Texte` | **Requis**. Nom de l'item sur lequel on veut supprimer un craft |
 
 #### Modifier les information d'un item
 
@@ -52,7 +65,7 @@ Cette commande recherche un item dans le fichier de sauvegarde. Il renvoie une f
 
 | Paramètre | Type     | Description                |
 | :-------- | :------- | :------------------------- |
-| `name` | `Texte` | **Optionnel**. Nom de l'item |
+| `name` | `Texte` | **Requis**. Nom de l'item |
 
 #### Afficher ou modifier un message commerce
 
