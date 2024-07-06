@@ -87,3 +87,16 @@ Cette commande renvoie un `Embed` contenant tous les objets suivant trois modes 
 ```
   /list-items
 ```
+
+#### Calculer le cout d'un craft
+
+Cette commande calcule le cout d'un craft avec une quantité en paramètre de la commande.
+
+```
+  /message-commerce
+```
+
+| Paramètre | Type     | Description                |
+| :-------- | :------- | :------------------------- |
+| `name` | `Texte` | **Requis**. Nom de l'item |
+| `quantity` | `Long` | **Requis**. Quantité à craft |
